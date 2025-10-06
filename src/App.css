@@ -1,17 +1,12 @@
-/* app.css — simple responsive styles for the internship deliverable */
-
-/* Reset-ish */
 * { box-sizing: border-box; }
 html,body,#root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #111827; background: #f7fafc; }
 
-/* Container */
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 16px;
 }
-
-/* Header */
 .site-header {
   background: #ffffff;
   border-bottom: 1px solid #e6e9ee;
@@ -55,7 +50,7 @@ html,body,#root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple
 .btn-primary { background:#0f62fe; color:#fff; }
 .btn-ghost { background:transparent; color:#374151; border-color:#e6e9ee; }
 
-/* Hero */
+
 .hero {
   background: linear-gradient(90deg,#dbeafe,#e0f2fe);
   border-radius:12px;
@@ -64,15 +59,11 @@ html,body,#root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple
 }
 .hero h1 { margin:0; font-size:28px; color:#0b4f6c; }
 .hero p { margin:8px 0 0; color:#334155; }
-
-/* Product grid */
 .products-grid {
   display:grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap:18px;
 }
-
-/* Product card */
 .product-card {
   background:#fff;
   border-radius:10px;
@@ -90,18 +81,17 @@ html,body,#root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple
 .product-meta { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px; }
 .price { font-weight:700; color:#0f62fe; }
 
-/* Product Details page */
 .product-details { display:grid; gap:18px; }
 .prod-grid { display:grid; grid-template-columns:1fr; gap:18px; }
 .prod-image { width:100%; height:360px; object-fit:cover; border-radius:10px; }
 
-/* Cart */
+
 .cart-empty { padding:20px; background:#fff; border:1px dashed #e6e9ee; border-radius:8px; color:#6b7280; }
 
-/* Footer */
+
 .site-footer { margin-top:40px; padding:18px 0; text-align:center; color:#6b7280; }
 
-/* Responsive */
+
 @media (min-width: 768px) {
   .hero h1 { font-size:34px; }
   .product-image { height:200px; }
