@@ -1,0 +1,110 @@
+/* app.css — simple responsive styles for the internship deliverable */
+
+/* Reset-ish */
+* { box-sizing: border-box; }
+html,body,#root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #111827; background: #f7fafc; }
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e6e9ee;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+.header-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 0;
+}
+.brand {
+  font-weight:700;
+  color:#0f62fe;
+  font-size:20px;
+  text-decoration:none;
+}
+.search {
+  flex:1;
+  max-width:560px;
+}
+.search input {
+  width:100%;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #e6e9ee;
+  outline:none;
+}
+.header-actions { display:flex; gap:10px; align-items:center; }
+.btn {
+  display:inline-block;
+  padding:8px 12px;
+  border-radius:8px;
+  text-decoration:none;
+  border:1px solid transparent;
+  cursor:pointer;
+}
+.btn-primary { background:#0f62fe; color:#fff; }
+.btn-ghost { background:transparent; color:#374151; border-color:#e6e9ee; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(90deg,#dbeafe,#e0f2fe);
+  border-radius:12px;
+  padding:28px;
+  margin:18px 0;
+}
+.hero h1 { margin:0; font-size:28px; color:#0b4f6c; }
+.hero p { margin:8px 0 0; color:#334155; }
+
+/* Product grid */
+.products-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap:18px;
+}
+
+/* Product card */
+.product-card {
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid #e6e9ee;
+  display:flex;
+  flex-direction:column;
+  transition: box-shadow .18s ease;
+}
+.product-card:hover { box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06); }
+.product-image { width:100%; height:160px; object-fit:cover; display:block; }
+.product-body { padding:12px; display:flex; flex-direction:column; gap:8px; flex:1; }
+.product-title { font-size:15px; font-weight:600; color:#111827; margin:0; }
+.product-desc { font-size:13px; color:#6b7280; margin:0; flex:1; }
+.product-meta { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px; }
+.price { font-weight:700; color:#0f62fe; }
+
+/* Product Details page */
+.product-details { display:grid; gap:18px; }
+.prod-grid { display:grid; grid-template-columns:1fr; gap:18px; }
+.prod-image { width:100%; height:360px; object-fit:cover; border-radius:10px; }
+
+/* Cart */
+.cart-empty { padding:20px; background:#fff; border:1px dashed #e6e9ee; border-radius:8px; color:#6b7280; }
+
+/* Footer */
+.site-footer { margin-top:40px; padding:18px 0; text-align:center; color:#6b7280; }
+
+/* Responsive */
+@media (min-width: 768px) {
+  .hero h1 { font-size:34px; }
+  .product-image { height:200px; }
+  .prod-grid { grid-template-columns: 1fr 1fr; align-items:start; }
+  .product-details { grid-template-columns: 1fr 1fr; gap:28px; }
+}
